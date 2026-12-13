@@ -380,6 +380,10 @@ int main()
     return 0;
 }
 # Output:
+
+
 <img width="1648" height="900" alt="image" src="https://github.com/user-attachments/assets/6e77e79b-8804-4a0c-a829-9f10e163199b" />
+
+
 # Result:
   Thus, the program was implemented and executed successfully, and the required output was obtained.
