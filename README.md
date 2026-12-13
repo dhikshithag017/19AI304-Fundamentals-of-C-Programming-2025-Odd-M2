@@ -14,7 +14,6 @@
   F: below 50
   
   The program should display the average marks up to two decimal places and the corresponding grade. 
-  
 # Date : 15/09/2026
 # Aim:
  To build a C program that receives inputs for a student’s marks in three subjects, calculates the average, and determines the grade using nested if-else statements with safe floating-point comparisons.
@@ -89,11 +88,8 @@ int main()
 
     return 0;
 }
-
 # Output:
-
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/e22721c4-ad59-4f8d-bee9-57088030aa49" />
-
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -139,11 +135,8 @@ int main()
 
     return 0;
 }
-
 # Output:
-
 <img width="1638" height="908" alt="image" src="https://github.com/user-attachments/assets/43718981-7b49-4a8e-9837-08c1b6a40f1a" />
-
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -217,11 +210,8 @@ int main()
 
     return 0;
 }
-
 # Output:
-
 <img width="1632" height="887" alt="image" src="https://github.com/user-attachments/assets/32052888-ba4b-42db-b819-775b813449ab" />
-
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -306,11 +296,8 @@ int main()
 
     return 0;
 }
-
 # Output:
-
 <img width="1645" height="912" alt="image" src="https://github.com/user-attachments/assets/f5776c47-00af-4e66-b6f7-aee42b8840a2" />
-
 # Result: 
   Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -392,10 +379,7 @@ int main()
 
     return 0;
 }
-
 # Output:
-
 <img width="1648" height="900" alt="image" src="https://github.com/user-attachments/assets/6e77e79b-8804-4a0c-a829-9f10e163199b" />
-
 # Result:
   Thus, the program was implemented and executed successfully, and the required output was obtained.
