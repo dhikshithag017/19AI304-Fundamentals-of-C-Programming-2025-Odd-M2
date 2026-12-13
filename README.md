@@ -91,6 +91,7 @@ int main()
 }
 
 # Output:
+
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/e22721c4-ad59-4f8d-bee9-57088030aa49" />
 
 
