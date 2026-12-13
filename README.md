@@ -302,6 +302,7 @@ int main()
 }
 
 # Output:
+
 <img width="1645" height="912" alt="image" src="https://github.com/user-attachments/assets/f5776c47-00af-4e66-b6f7-aee42b8840a2" />
 # Result: 
   Thus, the program was implemented and executed successfully, and the required output was obtained.
